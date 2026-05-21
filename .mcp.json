@@ -30,6 +30,15 @@
     "seats-aero": {
       "type": "http",
       "url": "https://seats.aero/mcp"
+    },
+    "documentdb-memory": {
+      "command": "documentdb-memory-mcp",
+      "env": {
+        "DOCUMENTDB_URI": "${DOCUMENTDB_URI:-unset}",
+        "DOCUMENTDB_DB": "${DOCUMENTDB_DB:-copilot_memory}",
+        "MEMORY_LOG_LEVEL": "${MEMORY_LOG_LEVEL:-info}"
+      },
+      "args": []
     }
   }
 }
